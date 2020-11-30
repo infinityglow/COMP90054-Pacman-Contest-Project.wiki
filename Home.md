@@ -16,4 +16,5 @@ This Wiki is used as external documentation to the project. We had much fun comp
 4. [Conclusions and Reflections](Conclusions-and-Reflections.md)
 
 # Youtube presentation - 
-[![COMP90054 Pacman Project Team Alpha](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/blob/master/images/video.png)](https://youtu.be/rWVaEUSTs_I)
+
+[![demo](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/blob/master/images/video.png)](https://www.youtube.com/watch?v=rWVaEUSTs_I&feature=youtu.be)
