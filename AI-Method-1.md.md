@@ -1,6 +1,6 @@
 # AI Method 1 - A-Star Search
 
-![Demo 1](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/tree/master/images/astarhome.gif)
+![Demo 1](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/blob/master/images/astarhome.gif)
 
 # Table of Contents
 - [Governing Strategy Tree](#governing-strategy-tree)
