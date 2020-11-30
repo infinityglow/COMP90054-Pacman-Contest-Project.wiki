@@ -15,6 +15,7 @@ This Wiki is used as external documentation to the project. We had much fun comp
 3. [Evolution and Experiments](Evolution.md)
 4. [Conclusions and Reflections](Conclusions-and-Reflections.md)
 
-# Youtube presentation - 
+# Youtube presentation
 
+![demo](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/blob/master/images/video.png)
 [![demo](https://github.com/infinityglow/COMP90054-Pacman-Contest-Project/blob/master/images/video.png)](https://www.youtube.com/watch?v=rWVaEUSTs_I&feature=youtu.be)
